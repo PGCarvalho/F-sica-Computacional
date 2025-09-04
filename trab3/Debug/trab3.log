@@ -1,0 +1,4 @@
+﻿  trab3.cpp
+C:\Users\pedro\Desktop\2122\trab3\trab3.cpp(86,10): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\pedro\Desktop\2122\trab3\trab3.cpp(88): warning C4715: '<lambda_023a263c9829235e5388085e37d71c15>::operator()': not all control paths return a value
+  trab3.vcxproj -> C:\Users\pedro\Desktop\2122\trab3\Debug\trab3.exe

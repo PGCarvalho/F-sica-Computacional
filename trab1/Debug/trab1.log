@@ -1,0 +1,12 @@
+﻿  trab1.cpp
+C:\Users\pedro\Desktop\2122\trab1\trab1.cpp(31,31): warning C4244: 'return': conversion from '__int64' to 'int', possible loss of data
+C:\Users\pedro\Desktop\2122\trab1\trab1.cpp(81,9): warning C4244: 'return': conversion from 'long double' to 'int', possible loss of data
+C:\Users\pedro\Desktop\2122\trab1\trab1.cpp(184,29): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+C:\Users\pedro\Desktop\2122\trab1\trab1.cpp(184,22): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+C:\Users\pedro\Desktop\2122\trab1\trab1.cpp(184,15): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+C:\Users\pedro\Desktop\2122\trab1\trab1.cpp(186,16): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+C:\Users\pedro\Desktop\2122\trab1\trab1.cpp(195,29): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+C:\Users\pedro\Desktop\2122\trab1\trab1.cpp(195,22): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+C:\Users\pedro\Desktop\2122\trab1\trab1.cpp(195,15): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+C:\Users\pedro\Desktop\2122\trab1\trab1.cpp(197,16): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+  trab1.vcxproj -> C:\Users\pedro\Desktop\2122\trab1\Debug\trab1.exe
